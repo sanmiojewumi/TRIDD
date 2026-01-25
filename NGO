@@ -1,0 +1,362 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+
+  <title>TRIDs Empowerment Initiative | Youth Skills Empowerment in Akure</title>
+
+  <!-- SEO -->
+  <meta name="description" content="TRIDs Empowerment Initiative is an NGO in Akure, Ondo State, Nigeria empowering youths with modern digital and vocational skills: graphic design, UI/UX, welding, aluminium fabrication and photography." />
+  <meta name="keywords" content="Youth empowerment Akure, NGO in Akure, skills training Akure, graphic design training Akure, UI UX training Akure, welding training Akure, aluminium fabrication Akure, photography training Akure, TRIDs" />
+  <meta name="author" content="TRIDs Empowerment Initiative" />
+
+  <!-- Open Graph / Social -->
+  <meta property="og:title" content="TRIDs Empowerment Initiative" />
+  <meta property="og:description" content="Empowering youths in Akure with modern skills for self‑reliance." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="icon.png" />
+  <meta name="twitter:card" content="summary" />
+
+  <!-- Tailwind CSS (CDN) -->
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <!-- Favicon / Logo -->
+  <link rel="icon" type="image/png" href="icon.png" />
+
+  <!-- Organization structured data (helps SEO) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "NGO",
+    "name": "TRIDs Empowerment Initiative",
+    "areaServed": "Akure, Ondo State, Nigeria",
+    "address": {
+      "@type": "PostalAddress",
+      "addressLocality": "Akure",
+      "addressRegion": "Ondo State",
+      "addressCountry": "NG"
+    },
+    "url": "https://www.tridsempowerment.com",
+    "logo": "icon.png",
+    "sameAs": [],
+    "description": "Empowering youths with modern digital and vocational skills for self‑reliance."
+  }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-900">
+
+  <!-- Sticky Header -->
+  <header class="sticky top-0 z-50 bg-green-800/95 text-white backdrop-blur border-b border-white/10">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex items-center justify-between">
+      <a href="#top" class="flex items-center gap-3">
+        <img src="icon.png" alt="TRIDs Logo" class="w-10 h-10 rounded-full ring-2 ring-white/30" />
+        <div class="leading-tight">
+          <p class="text-lg font-bold">TRIDs</p>
+          <p class="text-xs text-white/80">Empowerment Initiative • Akure</p>
+        </div>
+      </a>
+
+      <nav class="hidden md:flex items-center gap-5 text-sm">
+        <a href="#about" class="hover:underline">About</a>
+        <a href="#programs" class="hover:underline">Programs</a>
+        <a href="#gallery" class="hover:underline">Gallery</a>
+        <a href="#volunteer" class="hover:underline">Volunteer</a>
+        <a href="#location" class="hover:underline">Location</a>
+        <a href="#apply" class="inline-flex items-center rounded-lg bg-white text-green-800 px-4 py-2 font-semibold hover:bg-white/90">Apply</a>
+      </nav>
+
+      <a href="#apply" class="md:hidden inline-flex items-center rounded-lg bg-white text-green-800 px-4 py-2 text-sm font-semibold">Apply</a>
+    </div>
+  </header>
+
+  <!-- Hero -->
+  <main id="top">
+    <section class="bg-white">
+      <div class="max-w-6xl mx-auto px-6 py-16 md:py-20 grid md:grid-cols-2 gap-10 items-center">
+        <div>
+          <p class="inline-flex items-center gap-2 text-sm font-semibold text-green-800 bg-green-50 border border-green-100 px-3 py-1 rounded-full">
+            Empowering youths in Akure, Nigeria
+          </p>
+          <h1 class="text-4xl md:text-5xl font-extrabold mt-4 leading-tight">
+            Modern skills for <span class="text-green-800">self‑reliance</span> and opportunity.
+          </h1>
+          <p class="text-gray-700 mt-4 text-lg">
+            TRIDs Empowerment Initiative equips young people with practical digital and vocational skills that lead to real income and independence.
+          </p>
+
+          <div class="mt-7 flex flex-col sm:flex-row gap-3">
+            <a href="#apply" class="inline-flex justify-center items-center rounded-lg bg-green-800 text-white px-6 py-3 font-semibold hover:bg-green-900">
+              Apply to Join
+            </a>
+            <a href="#volunteer" class="inline-flex justify-center items-center rounded-lg bg-gray-900 text-white px-6 py-3 font-semibold hover:bg-black">
+              Become a Volunteer
+            </a>
+          </div>
+
+          <div class="mt-8 grid grid-cols-3 gap-4 text-center">
+            <div class="bg-gray-50 border border-gray-200 rounded-xl p-4">
+              <p class="text-2xl font-extrabold">5+</p>
+              <p class="text-xs text-gray-600 mt-1">Skill Tracks</p>
+            </div>
+            <div class="bg-gray-50 border border-gray-200 rounded-xl p-4">
+              <p class="text-2xl font-extrabold">Akure</p>
+              <p class="text-xs text-gray-600 mt-1">Ondo State</p>
+            </div>
+            <div class="bg-gray-50 border border-gray-200 rounded-xl p-4">
+              <p class="text-2xl font-extrabold">Youth</p>
+              <p class="text-xs text-gray-600 mt-1">Focused</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="relative">
+          <div class="absolute -inset-4 bg-green-100 rounded-3xl blur-2xl opacity-70"></div>
+          <div class="relative bg-white border border-gray-200 rounded-3xl shadow p-6">
+            <div class="flex items-center gap-4">
+              <img src="icon.png" alt="TRIDs" class="w-16 h-16 rounded-2xl" />
+              <div>
+                <p class="font-bold text-lg">TRIDs Empowerment Initiative</p>
+                <p class="text-sm text-gray-600">Digital + vocational training • Mentorship • Community</p>
+              </div>
+            </div>
+            <div class="mt-6 grid grid-cols-2 gap-3">
+              <div class="bg-gray-50 border border-gray-200 rounded-2xl p-4">
+                <p class="font-semibold">Hands‑on Training</p>
+                <p class="text-sm text-gray-600 mt-1">Practical learning you can use immediately.</p>
+              </div>
+              <div class="bg-gray-50 border border-gray-200 rounded-2xl p-4">
+                <p class="font-semibold">Career Guidance</p>
+                <p class="text-sm text-gray-600 mt-1">Portfolio, mentorship and work readiness.</p>
+              </div>
+              <div class="bg-gray-50 border border-gray-200 rounded-2xl p-4">
+                <p class="font-semibold">Community</p>
+                <p class="text-sm text-gray-600 mt-1">Build networks and grow together.</p>
+              </div>
+              <div class="bg-gray-50 border border-gray-200 rounded-2xl p-4">
+                <p class="font-semibold">Opportunity</p>
+                <p class="text-sm text-gray-600 mt-1">Skills that unlock jobs and business.</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="max-w-6xl mx-auto px-6 py-16">
+      <div class="grid md:grid-cols-2 gap-10 items-start">
+        <div>
+          <h2 class="text-3xl font-extrabold">About TRIDs</h2>
+          <p class="mt-4 text-gray-700 leading-relaxed">
+            TRIDs is a youth empowerment NGO in Akure, Ondo State, Nigeria. We help young people become self‑reliant by providing modern, practical and income‑generating skills.
+          </p>
+          <div class="mt-6 grid gap-3">
+            <div class="flex gap-3">
+              <span class="mt-1">✅</span>
+              <p class="text-gray-700"><span class="font-semibold">Mission:</span> Equip youths with relevant skills for employment and entrepreneurship.</p>
+            </div>
+            <div class="flex gap-3">
+              <span class="mt-1">✅</span>
+              <p class="text-gray-700"><span class="font-semibold">Vision:</span> A community of skilled, confident and financially independent youths.</p>
+            </div>
+            <div class="flex gap-3">
+              <span class="mt-1">✅</span>
+              <p class="text-gray-700"><span class="font-semibold">Location:</span> Akure, Ondo State, Nigeria.</p>
+            </div>
+          </div>
+        </div>
+
+        <div class="bg-white border border-gray-200 rounded-2xl shadow-sm p-6">
+          <h3 class="font-bold text-xl">How we train</h3>
+          <ol class="mt-4 space-y-3 text-gray-700">
+            <li><span class="font-semibold">1.</span> Orientation + skill track selection</li>
+            <li><span class="font-semibold">2.</span> Practical training sessions</li>
+            <li><span class="font-semibold">3.</span> Projects + portfolio building</li>
+            <li><span class="font-semibold">4.</span> Mentorship + growth support</li>
+          </ol>
+          <p class="mt-5 text-sm text-gray-600">
+            Want to support the mission? Volunteer as a trainer/mentor or partner with us.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Programs -->
+    <section id="programs" class="bg-gray-100">
+      <div class="max-w-6xl mx-auto px-6 py-16">
+        <div class="text-center max-w-2xl mx-auto">
+          <h2 class="text-3xl font-extrabold">Our Skill Programs</h2>
+          <p class="mt-3 text-gray-700">Choose a track and learn through hands‑on training, guided projects and mentorship.</p>
+        </div>
+
+        <div class="mt-10 grid sm:grid-cols-2 lg:grid-cols-3 gap-6">
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+            <h3 class="font-bold text-xl">Graphic Design</h3>
+            <p class="mt-2 text-gray-700">Branding, flyers, social media design, and visual communication.</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+            <h3 class="font-bold text-xl">UI / UX Design</h3>
+            <p class="mt-2 text-gray-700">User‑friendly product design, wireframes, prototypes, and design systems.</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+            <h3 class="font-bold text-xl">Photography</h3>
+            <p class="mt-2 text-gray-700">Lighting, composition, editing, and professional visual storytelling.</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+            <h3 class="font-bold text-xl">Welding</h3>
+            <p class="mt-2 text-gray-700">Practical welding skills for fabrication and real‑world projects.</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+            <h3 class="font-bold text-xl">Aluminium Fabrication</h3>
+            <p class="mt-2 text-gray-700">Doors, windows, frames and modern aluminium works.</p>
+          </div>
+          <div class="bg-white p-6 rounded-2xl shadow-sm border border-gray-200">
+            <h3 class="font-bold text-xl">More Skills</h3>
+            <p class="mt-2 text-gray-700">We regularly add new tracks based on youth needs and opportunities.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Gallery -->
+    <section id="gallery" class="max-w-6xl mx-auto px-6 py-16">
+      <div class="flex items-end justify-between gap-6 flex-wrap">
+        <div>
+          <h2 class="text-3xl font-extrabold">Gallery</h2>
+          <p class="mt-2 text-gray-700">Replace these placeholders with your real training photos anytime.</p>
+        </div>
+        <p class="text-sm text-gray-600">Tip: Name photos like <span class="font-mono">gallery-1.jpg</span>, <span class="font-mono">gallery-2.jpg</span>…</p>
+      </div>
+
+      <div class="mt-8 grid grid-cols-2 md:grid-cols-4 gap-4">
+        <img src="icon.png" alt="TRIDs youth training in Akure" class="rounded-2xl shadow-sm border border-gray-200 bg-white p-2" />
+        <img src="icon.png" alt="Skills acquisition program" class="rounded-2xl shadow-sm border border-gray-200 bg-white p-2" />
+        <img src="icon.png" alt="Workshop session" class="rounded-2xl shadow-sm border border-gray-200 bg-white p-2" />
+        <img src="icon.png" alt="Empowerment program" class="rounded-2xl shadow-sm border border-gray-200 bg-white p-2" />
+      </div>
+    </section>
+
+    <!-- Apply -->
+    <section id="apply" class="bg-gray-100">
+      <div class="max-w-6xl mx-auto px-6 py-16 text-center">
+        <h2 class="text-3xl font-extrabold">Apply for Our Programs</h2>
+        <p class="mt-3 text-gray-700">Ready to learn a skill? Complete the application form to get started.</p>
+
+        <!-- Replace with your real Google Form link -->
+        <a href="https://docs.google.com/forms" target="_blank" rel="noreferrer"
+           class="mt-6 inline-flex justify-center items-center rounded-xl bg-green-800 text-white px-8 py-3 font-semibold hover:bg-green-900">
+          Open Application Form
+        </a>
+
+        <div class="mt-8 flex justify-center">
+          <a href="https://wa.me/2348037732773" target="_blank" rel="noreferrer"
+             class="inline-flex items-center gap-2 rounded-xl bg-green-600 text-white px-6 py-3 font-semibold hover:bg-green-700">
+            💬 Chat on WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- Volunteer -->
+    <section id="volunteer" class="max-w-6xl mx-auto px-6 py-16">
+      <div class="bg-white border border-gray-200 rounded-3xl shadow-sm p-8 md:p-10">
+        <div class="grid md:grid-cols-2 gap-8 items-center">
+          <div>
+            <h2 class="text-3xl font-extrabold">Become a Volunteer</h2>
+            <p class="mt-3 text-gray-700">
+              Support youth empowerment in Akure by volunteering your time, skills, mentorship, or resources.
+            </p>
+            <ul class="mt-5 space-y-2 text-gray-700">
+              <li>• Volunteer as a trainer (digital or vocational)</li>
+              <li>• Mentor youths and review portfolios</li>
+              <li>• Donate tools/equipment or sponsor a cohort</li>
+            </ul>
+          </div>
+          <div class="text-center md:text-right">
+            <!-- Replace with your real Volunteer Google Form link -->
+            <a href="https://docs.google.com/forms" target="_blank" rel="noreferrer"
+               class="inline-flex justify-center items-center rounded-xl bg-blue-700 text-white px-8 py-3 font-semibold hover:bg-blue-800">
+              Volunteer Application Form
+            </a>
+            <p class="mt-3 text-sm text-gray-600">We will contact you after reviewing your submission.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Location -->
+    <section id="location" class="bg-gray-100">
+      <div class="max-w-6xl mx-auto px-6 py-16">
+        <div class="text-center">
+          <h2 class="text-3xl font-extrabold">Our Location</h2>
+          <p class="mt-3 text-gray-700">Akure, Ondo State, Nigeria</p>
+        </div>
+        <div class="mt-8 max-w-4xl mx-auto rounded-3xl overflow-hidden shadow-sm border border-gray-200 bg-white">
+          <iframe
+            title="TRIDs Location Map"
+            src="https://www.google.com/maps?q=Akure,+Ondo+State,+Nigeria&output=embed"
+            width="100%"
+            height="380"
+            style="border:0;"
+            loading="lazy">
+          </iframe>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-green-900 text-white">
+      <div class="max-w-6xl mx-auto px-6 py-10">
+        <div class="grid md:grid-cols-3 gap-8">
+          <div>
+            <div class="flex items-center gap-3">
+              <img src="icon.png" alt="TRIDs Logo" class="w-10 h-10 rounded-full" />
+              <div>
+                <p class="font-bold">TRIDs Empowerment Initiative</p>
+                <p class="text-sm text-white/80">Akure, Ondo State, Nigeria</p>
+              </div>
+            </div>
+            <p class="mt-4 text-sm text-white/80">
+              Empowering youths with modern skills for employment and entrepreneurship.
+            </p>
+          </div>
+
+          <div>
+            <p class="font-bold">Quick Links</p>
+            <div class="mt-3 grid gap-2 text-sm text-white/90">
+              <a href="#about" class="hover:underline">About</a>
+              <a href="#programs" class="hover:underline">Programs</a>
+              <a href="#gallery" class="hover:underline">Gallery</a>
+              <a href="#volunteer" class="hover:underline">Volunteer</a>
+              <a href="#apply" class="hover:underline">Apply</a>
+            </div>
+          </div>
+
+          <div>
+            <p class="font-bold">Contact</p>
+            <p class="mt-3 text-sm text-white/90">WhatsApp: +234 803 773 2773</p>
+            <p class="mt-1 text-sm text-white/80">Email: tridsempowerment@gmail.com <span class="text-white/60">(change if different)</span></p>
+            <div class="mt-4">
+              <a href="https://wa.me/2348037732773" target="_blank" rel="noreferrer" class="inline-flex items-center gap-2 rounded-xl bg-white text-green-900 px-5 py-2 font-semibold hover:bg-white/90">
+                💬 WhatsApp Us
+              </a>
+            </div>
+          </div>
+        </div>
+
+        <div class="mt-10 pt-6 border-t border-white/10 text-center text-sm text-white/70">
+          © 2026 TRIDs Empowerment Initiative. All rights reserved.
+        </div>
+      </div>
+    </footer>
+  </main>
+
+  <!-- Floating WhatsApp button -->
+  <a href="https://wa.me/2348037732773" target="_blank" rel="noreferrer"
+     class="fixed bottom-5 right-5 z-50 inline-flex items-center gap-2 rounded-full bg-green-600 text-white px-5 py-3 shadow-lg hover:bg-green-700">
+    💬 WhatsApp
+  </a>
+
+</body>
+</html>
